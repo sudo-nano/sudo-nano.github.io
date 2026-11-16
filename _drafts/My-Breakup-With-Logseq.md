@@ -44,7 +44,28 @@ In 2024, they announced a major refactor: Rather than keeping markdown files as 
 canonical storage format, [they would refactor to use a database.](https://discuss.logseq.com/t/why-the-database-version-and-how-its-going/26744)
 Frankly, I found this terrifying, but they said it was to shed an unsustainable technical
 debt load. I certainly believe that, as the app's performance was awful compared to
-Obsidian.
+Obsidian, so I was willing to entertain the idea as long as they showed they would end
+this refactor with a reasonable maintenance burden and their priorities straight.
+Supposedly, the new version would have a "markdown mirror" that automatically maintains
+markdown files based on the database, and the markdown-based version would go into 
+maintenance mode and become "Logseq OG." 
+I struggled to swallow their claim that the markdown mirror would maintain feature parity
+with the DB version, and especially the maintenance mode claim, since they still hadn't
+fixed the core markdown parsing bug I previously mentioned. Maybe they would do a round 
+of bug fixes on OG before going all in on the DB version.[^2] Still, I carried on and 
+completed my bachelor's thesis using Logseq as my primary note taking app.
+
+Later, several things happened in quick succession: they decided to switch the database 
+version into the main branch of
+the main repository (a semantic choice that surely has archivists tearing their hair out), 
+they chose to do this before their own tool for importing markdown graphs to DB even
+worked, and I learned they were vibe coding the rewrite. The cherry on top was that 
+Obsidian's importer for Logseq worked better than Logseq's own. There was a minor bug
+with namespaces, but I filed a report and it was fixed in 3 days. I was absolutely
+blown away by the turnaround. 
+
 
 ## Footnotes
 [^1]: To those who ask "why not handwrite," I have an eye issue where looking up and down between my notes and a blackboard or projector screen makes my eyes take longer to refocus. Touch typing is the best way I've found to mitigate this. Even though writing raw LaTeX live is insane, I type at 110 WPM, so it's manageable.
+
+[^2]: This was, in retrospect, nuclear grade copium.
