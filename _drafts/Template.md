@@ -10,6 +10,6 @@ hidden: true
 ## asdf 
 qwerty
 
-## Footnotes
-
 ## References
+
+## Footnotes
