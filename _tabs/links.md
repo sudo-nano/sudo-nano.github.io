@@ -31,6 +31,7 @@ This section is for nonfiction writing that I think everyone should read.
   - Everyone ends up in a crisis at some point. Be the kind of person that can be saved when it happens.
   - This focuses on cybersecurity incident response, but the lessons are applicable to all emergencies.
 - [You Must Read At Least One Book To Ride](https://ludic.mataroa.blog/blog/you-must-read-at-least-one-book-to-ride/)
-  - Nik Suresh, writer of Ludicity, very frankly discusses the levels of competence in professional work
+  - Nikhil Suresh, writer of Ludicity, very frankly discusses the levels of competence in professional work.
+  - I think his conclusion (that workforces being filled with hopeless rubes is good for people actually trying to advance) lacks imagination. I imagine a world where we have UBI and no more useless jobs. However, the rest of this post is useful for showing people just how far competence can go.
 
 [^1]: I was going to call this section "How to Human," but at least one maned wolf reads this blog. :3
