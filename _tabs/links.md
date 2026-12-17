@@ -17,6 +17,16 @@ Here's some stuff on the internet that I think is fun.
   - A webpage built to survive digital infrastructure decay and link rot, with instructions on how to make your own pages more resilient.
 
 ## Readings for All Beings[^1]
+This section is for nonfiction writing that I think everyone should read.
+
+- *Never Split the Difference* by Chris Voss 
+  - An extremely practical and immediately applicable book about negotiation, written by a former FBI hostage negotiator. 
+  - You'll get more out of this book if you read *Thinking, Fast and Slow* first, but that is by no means required if the latter is too difficult of a read for you. 
+- *Thinking, Fast and Slow* by Daniel Kahneman
+  - Discusses the two ways the brain forms thoughts: *System 1,* which is fast and emotional, and *System 2,* which is slow and logical. 
+  - Ultimately every decision is made emotionally by system 1. System 2 can only influence system 1, not make decisions outright. 
+  - Everyone needs to read this so that people stop deluding themselves into thinking they're immune to emotional arguments. 
+  - This book is dense and academic. Take your time with it.
 - [Empowering Business Leaders to be Savable Victims: Drawing Incident Response Insights from Rescue Scuba Diving](https://discernibleinc.com/blog/empowering-business-leaders-to-be-savable-victims-drawing-incident-response-insights-from-rescue-scuba-diving) 
   - Everyone ends up in a crisis at some point. Be the kind of person that can be saved when it happens.
   - This focuses on cybersecurity incident response, but the lessons are applicable to all emergencies.
