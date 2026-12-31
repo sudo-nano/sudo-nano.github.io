@@ -24,15 +24,21 @@ It may be fantasy, but the things we fantasize about provide insight into our in
 thoughts, desires, and preconceived notions. 
 While we're fantasizing, why not instead imagine a world where the societal problems we
 face have been solved? 
-To do that, we must first acknowledge those problems in their entirety, and that they are 
-scary and nontrivial to solve. 
-Some wish not to do this, though J. Zachary Pike's *Orconomics* does a great job of 
-this.
+To do that, we must first acknowledge those problems in their entirety: they are complex
+and nontrivial to solve. 
+Addressing these problems in a way that doesn't feel hand-wavy is challenging, but it can
+be done.[^1]
 
 ## asdf 
 > There is no space we can create in a world as damaged as the one we live in which is absent from violence. That we even think it is possible says more about our privilege than anything else. Our only autonomy lies in how we negotiate and use power and violence ourselves. 
 > [*Safety is an Illusion*](https://theanarchistlibrary.org/library/anonymous-the-broken-teapot#toc1), Reflections on Accountability by Angustia Celeste
 
-## Footnotes
+<!-- Consider changing this to cite a different passage from The Broken Teapot, bc this one doesn't exactly line up with the point -->
+*Safety is an Illusion* is not an article I entirely agree with. However, it makes an
+important point: community is not something you have, it's something you participate in.
+If your group shatters at the first sign of interpersonal conflict, that is not a 
+community.
 
-## References
+## References 
+## Footnotes
+[^1]: In particular, *Orconomics* by J. Zachary Pike does a fantastic job of showing the effect the DnD questing economy has on the setting and its people, along with the racism inherent to the original DnD setting. Despite these heavy topics, the series is hilarious and approachable.
